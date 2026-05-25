@@ -1,0 +1,6 @@
+node_modules
+# Keep environment variables out of version control
+.nv
+.env
+exportToHTML/
+/src/generated/prisma
